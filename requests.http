@@ -1,0 +1,21 @@
+### Register
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+  "email": "adresse@mail.com",
+  "password": "password"
+}
+
+### Login
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "email": "adresse@mail.com",
+  "password": "password"
+}
+
+### Protected
+GET http://localhost:3000/protected
+Authorization: Bearer eyJhbGciOiJSUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZHJlc3NlQG1haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NzA3MzY5NzksImV4cCI6MTc3MDczNzU3OSwiaXNzIjoibWluaS1zaXRlIn0.QnGnnrP_YSNB5c_GqWgRazH0R1LAqDf8ETpNM9poyEOlwUYfZNTmlBS6CUviekVYW678NPPFP2IiC0N7ZGkFpSVjtwjWJeNGAR9h3IoUu1PuSrPd_x0HnY4CJbW_55iWgDUERDPjSRJLPBf2gTiuSxHgXclKOxiYfhNMJX11aCwps9Fq0hmqm5cDu0HSMsUd2JqkM12Xxatn_D3RWeKvxQ4Jo6SSdfaOMI_1z6UR38ctg5RrWWEWabvt-s8HYBj4KjiKJCeUEUXpBqPr_8OGNx7dYXcUFaQuiMUOD2P2pNQqNeQ2bYV27rLg70FfGBOcmWW6jZC6NDLH6cH0RQcBNA
